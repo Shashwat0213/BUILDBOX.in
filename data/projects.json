@@ -1,56 +1,69 @@
-
 {
   "projects": [
     {
       "name": "MARVEL MCU TRACKER",
       "category": "website",
-      "categoryLabel": "WEBSITE + APP",
+      "categoryLabel": "WEBSITE + ANDROID APP",
       "icon": "✦",
       "description": "Explore and track Marvel movies, series and specials in story order.",
-      "details": "A Marvel Cinematic Universe tracking project with a story-order catalogue, Firebase account features and progress tracking. The Android app download page is also available.",
+      "details": "A Marvel Cinematic Universe tracking platform with a story-order catalogue, account and cloud features, personal tracking, and a dedicated Android application (v1.6.0).",
       "website": "https://shashwat0213.github.io/MARVEL-MCU-TRACKER/",
       "download": "https://shashwat0213.github.io/MARVEL-MCU-TRACKER/download.html",
       "github": "https://github.com/Shashwat0213/MARVEL-MCU-TRACKER",
-      "tags": ["Marvel", "MCU", "Tracker", "Firebase", "Android"]
+      "tags": [
+        "Marvel",
+        "MCU",
+        "Tracker",
+        "Firebase",
+        "Android",
+        "v1.6.0"
+      ]
     },
     {
       "name": "CINEVAULT",
       "category": "website",
-      "categoryLabel": "WEBSITE",
+      "categoryLabel": "WEBSITE + ANDROID APP",
       "icon": "▣",
       "description": "A personal space to explore and track movies and web series.",
-      "details": "CINEVAULT is a movie and web-series tracking project designed to help users organise titles, mark favourites and keep track of their entertainment collection.",
+      "details": "A movie and web-series tracking project designed to organise titles, mark favourites and manage an entertainment collection. Native Android app v5.0.1.",
       "website": "https://shashwat0213.github.io/CINEVAULT/",
-      "tags": ["Movies", "Web Series", "Entertainment", "Tracker"]
+      "download": "https://github.com/Shashwat0213/CINEVAULT/releases/latest",
+      "tags": [
+        "Movies",
+        "Web Series",
+        "Entertainment",
+        "Tracker",
+        "Android",
+        "v5.0.1"
+      ]
     },
     {
       "name": "NEXUS AI",
       "category": "ai",
-      "categoryLabel": "AI WORKSPACE",
+      "categoryLabel": "AI WORKSPACE + ANDROID APP",
       "icon": "◇",
       "description": "A multi-model AI workspace bringing different AI providers together.",
-      "details": "NEXUS AI is a multi-model AI workspace project with a responsive interface, Firebase authentication and a backend gateway for supported AI providers.",
+      "details": "A multi-model AI workspace with a responsive interface, Firebase authentication, cloud features and a backend gateway for supported AI providers. Native Android app v3.10.0.",
       "website": "https://shashwat0213.github.io/NEXUS.ai/",
+      "download": "https://github.com/Shashwat0213/Ai2/releases/latest",
       "github": "https://github.com/Shashwat0213/Ai2",
-      "tags": ["AI", "Multi Model", "Gemini", "Groq", "OpenRouter"]
-    },
-    {
-      "name": "J.A.R.V.I.S.",
-      "category": "ai",
-      "categoryLabel": "AI ASSISTANT",
-      "icon": "◎",
-      "description": "A personal AI assistant interface and automation experiment.",
-      "details": "An experimental personal assistant project exploring voice interaction, AI responses, Firebase authentication and an Android-focused assistant experience.",
-      "website": "https://shashwat0213.github.io/Jarvis-/",
-      "github": "https://github.com/Shashwat0213/Jarvis-",
-      "tags": ["AI", "Assistant", "Voice", "Firebase"]
+      "tags": [
+        "AI",
+        "Multi Model",
+        "Gemini",
+        "Groq",
+        "OpenRouter",
+        "Firebase",
+        "Android",
+        "v3.10.0"
+      ]
     }
   ],
   "milestones": [
     {
       "date": "PROJECT MILESTONE",
       "title": "MARVEL MCU TRACKER",
-      "description": "Built a catalogue to explore Marvel content in story order, with tracking features."
+      "description": "Built a catalogue to explore Marvel content in story order, with personal tracking and Android app support."
     },
     {
       "date": "PROJECT MILESTONE",
@@ -59,13 +72,18 @@
     },
     {
       "date": "PROJECT MILESTONE",
-      "title": "NEXUS AI Workspace",
-      "description": "Started building a workspace that connects multiple AI model providers."
+      "title": "CINEVAULT",
+      "description": "Created a movie and web-series tracking experience with a dedicated Android application."
     },
     {
       "date": "PROJECT MILESTONE",
-      "title": "J.A.R.V.I.S. Prototype",
-      "description": "Experimented with a personal assistant interface and voice interaction."
+      "title": "NEXUS AI Workspace",
+      "description": "Built a multi-provider AI workspace with a dedicated Android application."
+    },
+    {
+      "date": "PORTFOLIO MILESTONE",
+      "title": "BUILDBOX",
+      "description": "Brought the project collection together in one personal portfolio."
     }
   ]
 }
