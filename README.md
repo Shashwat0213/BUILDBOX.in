@@ -1,169 +1,120 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:17233F,100:00D9FF&height=210&section=header&text=BUILDBOX&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=EVERYTHING%20I%27VE%20BUILT.%20ONE%20PLACE.&descAlignY=60&descSize=15" width="100%" />◈ MY DIGITAL UNIVERSE
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,50:172554,100:06B6D4&height=200&section=header&text=BUILDBOX&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Everything%20I've%20Built.%20One%20Place.&descSize=18&descAlignY=58" width="100%"/>BUILDBOX.in
 
-A COLLECTION OF WEBSITES, NATIVE APPS & AI PROJECTS
+Everything I've Built. One Place.
 
-<br/><a href="https://shashwat0213.github.io/BUILDBOX.in/">
-  <img src="https://img.shields.io/badge/🌐_VISIT_BUILDBOX-00D9FF?style=for-the-badge&logoColor=black" />
-</a>
-<a href="https://github.com/Shashwat0213">
-  <img src="https://img.shields.io/badge/MY_GITHUB-171717?style=for-the-badge&logo=github&logoColor=white" />
-</a></div>---
+A personal portfolio showcasing web experiences, Android applications, AI experiments and development projects.
 
-◈ ABOUT
+""Visit Portfolio" (https://img.shields.io/badge/VISIT-PORTFOLIO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://shashwat0213.github.io/BUILDBOX.in/)
+""GitHub" (https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/Shashwat0213/BUILDBOX.in)
 
-BuildBox is my personal digital portfolio — a central hub showcasing the projects I create, the ideas I explore, and the digital experiences I build.
+</div>---
 
-From web platforms and native Android applications to AI-powered workspaces, every project represents a different experiment in technology and creativity.
+◈ ABOUT BUILDBOX
 
-«Just crazy and nothing. I build, experiment, learn and keep creating.»
+BuildBox is my personal digital portfolio — a central place to showcase the projects I create, the technologies I explore, and the things I build.
 
----
+It brings together my work across web development, Android applications, authentication systems, cloud integration and multi-provider AI platforms.
 
-◈ PROJECT SHOWCASE
+«"Just crazy and nothing."»
 
-01. MARVEL MCU TRACKER
+◈ FEATURED PROJECTS
 
-<img src="https://img.shields.io/badge/MARVEL-MCU_TRACKER-E62429?style=for-the-badge&logo=marvel&logoColor=white" />A Marvel Cinematic Universe tracking platform designed to explore movies, series and specials in story order.
+1. MARVEL MCU TRACKER
 
-Highlights
+A dedicated platform for exploring and tracking the Marvel Cinematic Universe.
 
-- MCU story-order catalogue.
-- Personal content tracking experience.
-- Firebase-based account and cloud features.
+- Track MCU movies, series and specials.
+- Explore the MCU in story order.
+- Account and cloud-based features.
 - Dedicated Android application.
 
-<div align="left">
-<a href="https://shashwat0213.github.io/MARVEL-MCU-TRACKER/">
-  <img src="https://img.shields.io/badge/🌐_OPEN_WEBSITE-00D9FF?style=for-the-badge" />
-</a>
-<a href="https://shashwat0213.github.io/MARVEL-MCU-TRACKER/download.html">
-  <img src="https://img.shields.io/badge/📱_ANDROID_APP_v1.6.0-32CD75?style=for-the-badge" />
-</a>
-<a href="https://github.com/Shashwat0213/MARVEL-MCU-TRACKER">
-  <img src="https://img.shields.io/badge/💻_SOURCE_CODE-171717?style=for-the-badge&logo=github" />
-</a>
-</div>---
+<div align="left">""Open Website" (https://img.shields.io/badge/OPEN-WEBSITE-E62429?style=for-the-badge&logo=marvel&logoColor=white)" (https://shashwat0213.github.io/MARVEL-MCU-TRACKER/)
+""Android App" (https://img.shields.io/badge/ANDROID-APP-3DDC84?style=for-the-badge&logo=android&logoColor=white)" (https://shashwat0213.github.io/MARVEL-MCU-TRACKER/download.html)
+""GitHub" (https://img.shields.io/badge/GITHUB-SOURCE-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/Shashwat0213/MARVEL-MCU-TRACKER)
 
-02. CINEVAULT
+</div>2. CINEVAULT
 
-<img src="https://img.shields.io/badge/CINEVAULT-MOVIE_TRACKER-8B5CF6?style=for-the-badge" />A movie and web-series tracking platform built to organise entertainment collections and keep track of favourites.
+A movie and web-series tracking experience designed to organize entertainment collections.
 
-Highlights
-
-- Movie and web-series collection.
-- Personal tracking and favourites.
+- Movie and web-series tracking.
+- Personal collections and favourites.
 - Dedicated native Android application.
 
-<div align="left">
-<a href="https://shashwat0213.github.io/CINEVAULT/">
-  <img src="https://img.shields.io/badge/🌐_OPEN_WEBSITE-00D9FF?style=for-the-badge" />
-</a>
-<a href="https://github.com/Shashwat0213/CINEVAULT/releases/latest">
-  <img src="https://img.shields.io/badge/📱_ANDROID_APP_v5.0.1-32CD75?style=for-the-badge" />
-</a>
-</div>---
+<div align="left">""Open Website" (https://img.shields.io/badge/OPEN-WEBSITE-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://shashwat0213.github.io/CINEVAULT/)
+""Android App" (https://img.shields.io/badge/ANDROID-APP-3DDC84?style=for-the-badge&logo=android&logoColor=white)" (https://github.com/Shashwat0213/CINEVAULT/releases/latest)
 
-03. NEXUS AI
+</div>3. NEXUS AI
 
-<img src="https://img.shields.io/badge/NEXUS_AI-MULTI_MODEL_WORKSPACE-A78BFA?style=for-the-badge" />A multi-model AI workspace designed to bring different AI providers together through a unified interface.
+A multi-model AI workspace bringing different AI providers together.
 
-Highlights
-
-- Multi-model AI workspace.
-- Multiple AI provider integrations.
+- Multi-provider AI integration.
+- Unified AI workspace.
 - Firebase authentication and cloud features.
 - Dedicated native Android application.
 
-<div align="left">
-<a href="https://shashwat0213.github.io/NEXUS.ai/">
-  <img src="https://img.shields.io/badge/🌐_OPEN_WEBSITE-00D9FF?style=for-the-badge" />
-</a>
-<a href="https://github.com/Shashwat0213/Ai2/releases/latest">
-  <img src="https://img.shields.io/badge/📱_ANDROID_APP_v3.10.0-32CD75?style=for-the-badge" />
-</a>
-<a href="https://github.com/Shashwat0213/Ai2">
-  <img src="https://img.shields.io/badge/💻_SOURCE_CODE-171717?style=for-the-badge&logo=github" />
-</a>
-</div>---
-
-◈ NATIVE ANDROID APPLICATIONS
-
-<div align="center">APPLICATION| VERSION| PLATFORM
-MARVEL MCU TRACKER| "v1.6.0"| ANDROID
-CINEVAULT| "v5.0.1"| ANDROID
-NEXUS AI| "v3.10.0"| ANDROID
+<div align="left">""Open Website" (https://img.shields.io/badge/OPEN-WEBSITE-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://shashwat0213.github.io/NEXUS.ai/)
+""Android App" (https://img.shields.io/badge/ANDROID-APP-3DDC84?style=for-the-badge&logo=android&logoColor=white)" (https://github.com/Shashwat0213/Ai2/releases/latest)
+""GitHub" (https://img.shields.io/badge/GITHUB-SOURCE-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/Shashwat0213/Ai2)
 
 </div>---
 
 ◈ DEVELOPMENT JOURNEY
 
-A few milestones from my project-building journey.
-
-<div align="center"><img src="https://img.shields.io/badge/01-MARVEL_MCU_TRACKER-E62429?style=for-the-badge" /><img src="https://img.shields.io/badge/02-FIREBASE_INTEGRATION-FFCA28?style=for-the-badge" /><img src="https://img.shields.io/badge/03-CINEVAULT-8B5CF6?style=for-the-badge" /><img src="https://img.shields.io/badge/04-NEXUS_AI-A78BFA?style=for-the-badge" /><img src="https://img.shields.io/badge/05-BUILDBOX-00D9FF?style=for-the-badge" /></div>- Building interactive web experiences.
+- Building interactive web experiences.
 - Exploring authentication and cloud integration.
 - Developing native Android applications.
 - Experimenting with multi-provider AI systems.
 - Bringing projects together in one portfolio.
 
----
-
 ◈ TECHNOLOGY STACK
 
-<div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,firebase,nodejs,github,androidstudio&theme=dark" /><br/><br/>
+<div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,json,firebase,nodejs,github,android&theme=dark" alt="Technology Stack"/></div>Core technologies and platforms:
 
-"HTML5" (https://img.shields.io/badge/HTML5-Structure-E34F26?style=flat-square)
-"CSS3" (https://img.shields.io/badge/CSS3-Design-1572B6?style=flat-square)
-"JavaScript" (https://img.shields.io/badge/JavaScript-Interactions-F7DF1E?style=flat-square)
-"JSON" (https://img.shields.io/badge/JSON-Project_Data-555555?style=flat-square)
-"GitHub Pages" (https://img.shields.io/badge/GitHub_Pages-Hosting-222222?style=flat-square)
+- HTML5 — Web structure
+- CSS3 — Interface styling and responsive layouts
+- JavaScript — Interactive functionality
+- JSON — Structured project data
+- Firebase — Authentication and cloud integration
+- Node.js — Backend development
+- GitHub — Source control and project hosting
+- Android — Native mobile applications
 
-</div>---
+---
 
 ◈ BUILDBOX FEATURES
 
 - Modern Interface — Futuristic dark visual design.
 - Responsive Experience — Mobile, tablet and desktop layouts.
-- Project Discovery — Browse the complete project collection.
-- Live Search — Find projects quickly.
-- Category Filters — Explore projects by type.
-- Direct Access — Website, app and repository buttons.
-- Project Timeline — Follow development milestones.
-
----
+- Project Showcase — Centralized display of development projects.
+- Project Discovery — Search and filtering functionality.
+- Dynamic Content — Project information managed through JSON.
+- Direct Access — Quick links to websites, repositories and applications.
+- Unified Portfolio — Multiple projects presented in one place.
 
 ◈ REPOSITORY STRUCTURE
 
 BUILDBOX.in/
 │
 ├── index.html
+├── README.md
 │
 ├── assets/
 │   ├── style.css
 │   └── app.js
 │
-├── data/
-│   └── projects.json
-│
-└── README.md
+└── data/
+    └── projects.json
 
----
+◈ CONNECT
 
-◈ CONNECT WITH ME
+<div align="center">Created and maintained by Shashwat.
 
-<div align="center">SHASHWAT
+""GitHub Profile" (https://img.shields.io/badge/GITHUB-SHASHWAT0213-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/Shashwat0213)
+""Email" (https://img.shields.io/badge/EMAIL-CONTACT-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:mcutrackersupport@gmail.com)
+""Portfolio" (https://img.shields.io/badge/PORTFOLIO-BUILDBOX-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://shashwat0213.github.io/BUILDBOX.in/)
 
-<a href="https://github.com/Shashwat0213">
-  <img src="https://img.shields.io/badge/GITHUB-FOLLOW_MY_WORK-171717?style=for-the-badge&logo=github&logoColor=white" />
-</a><a href="mailto:mcutrackersupport@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-GET_IN_TOUCH-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a></div>---
+</div>---
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:17233F,100:080B16&height=120&section=footer" width="100%" />◈ BUILDBOX
-
-EVERYTHING I'VE BUILT. ONE PLACE.
-
-MADE WITH CURIOSITY · POWERED BY CODE
-
-© SHASHWAT — ALL RIGHTS RESERVED.
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:172554,100:080B18&height=120&section=footer" width="100%"/>BUILDBOX.in © 2027 — Built with curiosity and creativity.
 
 </div>
