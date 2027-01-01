@@ -1,93 +1,174 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#080d18">
-  <meta name="description" content="BuildBox — Everything I've Built. One Place. Apps, websites, projects and achievements by Shashwat.">
-  <title>BuildBox — Everything I've Built</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/app.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="BuildBox — Everything I've Built. One Place.">
+  <title>BuildBox | Shashwat's Projects</title>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script src="./assets/app.js" defer></script>
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="BuildBox home"><span>BUILD</span><b>BOX</b><i>.</i></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav id="navLinks">
-      <a href="#home">Home</a><a href="#work">Explore</a><a href="#achievements">Achievements</a><a href="#about">About</a>
-      <a class="nav-cta" href="https://github.com/Shashwat0213" target="_blank" rel="noreferrer">GitHub ↗</a>
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="BuildBox home">
+      <span class="brand-icon">B</span>
+      <span>BUILD<span class="accent">BOX</span><small>MY DIGITAL UNIVERSE</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"
+      aria-expanded="false">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-contact">Contact ↗</a>
     </nav>
   </header>
 
   <main>
     <section class="hero section" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> PERSONAL DIGITAL HUB</div>
-        <h1>Everything I've<br><em>built.</em> <span>One place.</span></h1>
-        <p class="hero-sub">A collection of apps, websites, experiments and ideas — made by Shashwat.</p>
-        <div class="hero-actions"><a class="button primary" href="#work">Explore creations <span>↘</span></a><a class="button secondary" href="#about">About me</a></div>
-        <div class="hero-note"><span class="tiny-line"></span> CREATE · BUILD · SHOWCASE</div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="status-dot"></span> PERSONAL PROJECT PORTFOLIO</div>
+        <h1>Everything I've<br> <span class="gradient-text">Built.</span><br>One Place.</h1>
+        <p class="hero-description">
+          Welcome to my digital playground — a collection of ideas,
+          experiments, websites, apps and AI projects built with curiosity.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore Projects <span>↘</span></a>
+          <a class="btn btn-secondary" href="https://github.com/Shashwat0213"
+             target="_blank" rel="noopener noreferrer">My GitHub ↗</a>
+        </div>
+        <div class="hero-note">DESIGNED, BUILT & EXPERIMENTED BY SHASHWAT</div>
       </div>
-      <div class="hero-art" aria-label="BuildBox abstract digital artwork">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="core"><div class="core-mark">B<span>B</span></div><small>BUILD / BOX</small></div>
-        <div class="float-tag tag-top">✦ IDEAS → REALITY</div><div class="float-tag tag-bottom">SHASHWAT // CREATOR</div>
-        <div class="art-grid"></div>
+
+      <div class="hero-visual" aria-label="BuildBox digital illustration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="core">
+          <span class="core-symbol">B</span>
+          <span class="core-label">BUILD / CREATE</span>
+        </div>
+        <div class="float-card float-card-top">✦ &nbsp; IDEAS TO REALITY</div>
+        <div class="float-card float-card-bottom">{"status":"building"}</div>
       </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span>01 / 04</span></div>
     </section>
 
-    <section class="stats section">
-      <div><strong id="websiteCount">03</strong><span>WEBSITES</span></div>
-      <div><strong id="appCount">02</strong><span>APP LISTINGS</span></div>
-      <div><strong id="milestoneCount">05</strong><span>MILESTONES</span></div>
-      <div><strong>∞</strong><span>MORE TO BUILD</span></div>
+    <section class="stats section" aria-label="Portfolio statistics">
+      <div class="stat-card">
+        <strong id="websiteCount">0</strong>
+        <span>WEBSITES</span>
+      </div>
+      <div class="stat-card">
+        <strong id="appCount">0</strong>
+        <span>APPS & TOOLS</span>
+      </div>
+      <div class="stat-card">
+        <strong id="milestoneCount">0</strong>
+        <span>MILESTONES</span>
+      </div>
+      <div class="stat-card">
+        <strong>∞</strong>
+        <span>IDEAS TO BUILD</span>
+      </div>
     </section>
 
-    <section class="work section" id="work">
+    <section class="section projects-section" id="projects">
       <div class="section-heading">
-        <div><div class="eyebrow">THE COLLECTION / 02</div><h2>Selected <em>creations.</em></h2><p>Explore the things I've put into the world.</p></div>
-        <span class="section-index">01 — 03</span>
+        <div>
+          <div class="eyebrow">THE COLLECTION</div>
+          <h2>My <span class="gradient-text">Projects.</span></h2>
+          <p>Things I've imagined, designed and brought to life.</p>
+        </div>
+        <span class="project-total" id="projectTotal">Loading projects...</span>
       </div>
-      <div class="toolbar">
-        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Search projects..." aria-label="Search projects"></label>
-        <div class="filters" role="group" aria-label="Filter projects">
-          <button class="filter active" data-filter="all">All</button><button class="filter" data-filter="website">Websites</button><button class="filter" data-filter="app">Apps</button><button class="filter" data-filter="ai">AI</button>
+
+      <div class="project-toolbar">
+        <label class="search-box">
+          <span>⌕</span>
+          <input type="search" id="searchInput" placeholder="Search projects..." aria-label="Search projects">
+        </label>
+        <div class="filter-buttons" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="website">Websites</button>
+          <button class="filter-btn" data-filter="app">Apps</button>
+          <button class="filter-btn" data-filter="ai">AI Projects</button>
         </div>
       </div>
-      <div class="project-grid" id="projectGrid" aria-live="polite"></div>
-      <p class="empty-state" id="emptyState" hidden>No projects match your search.</p>
+
+      <div class="project-grid" id="projectGrid">
+        <div class="loading-state">Loading projects...</div>
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <span>⌕</span>
+        <h3>No projects found</h3>
+        <p>Try another search or category.</p>
+      </div>
     </section>
 
-    <section class="achievements section" id="achievements">
+    <section class="section journey-section" id="journey">
       <div class="section-heading">
-        <div><div class="eyebrow">PROGRESS LOG / 03</div><h2>Built along <em>the way.</em></h2><p>Development milestones from the projects journey.</p></div>
-        <span class="section-index">MILESTONES</span>
+        <div>
+          <div class="eyebrow">THE PROCESS</div>
+          <h2>Build. Learn. <span class="gradient-text">Repeat.</span></h2>
+          <p>A few milestones from my development journey.</p>
+        </div>
       </div>
-      <div class="timeline" id="timeline"></div>
+      <div class="timeline" id="timeline">
+        <div class="loading-state">Loading journey...</div>
+      </div>
     </section>
 
-    <section class="about section" id="about">
+    <section class="section about-section" id="about">
       <div class="about-panel">
-        <div><div class="eyebrow">A LITTLE ABOUT ME / 04</div><h2>Just crazy<br><em>and nothing.</em></h2></div>
-        <div class="about-right"><p>I'm Shashwat. I like turning ideas into digital things — from useful apps and websites to AI-powered experiments.</p><a class="text-link" href="https://github.com/Shashwat0213" target="_blank" rel="noreferrer">Find me on GitHub <span>↗</span></a></div>
+        <div class="about-mark">B<span>.</span></div>
+        <div class="about-copy">
+          <div class="eyebrow">A LITTLE ABOUT ME</div>
+          <h2>Hey, I'm <span class="gradient-text">Shashwat.</span></h2>
+          <p>
+            Just crazy and nothing. I enjoy exploring technology, turning
+            random ideas into real projects, experimenting with code and
+            learning something new with every build.
+          </p>
+          <p class="about-highlight">Curiosity is the starting point. Building is the fun part.</p>
+        </div>
       </div>
     </section>
 
-    <section class="contact section" id="contact">
-      <div class="eyebrow">HAVE SOMETHING IN MIND?</div><h2>Let's make<br><em>something real.</em></h2>
-      <div class="contact-row"><a class="button primary" href="mailto:mcutrackersupport@gmail.com">Get in touch ↗</a><a class="button secondary" href="https://github.com/Shashwat0213" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel">
+        <div class="eyebrow">HAVE AN IDEA?</div>
+        <h2>Let's make something <span class="gradient-text">interesting.</span></h2>
+        <p>Explore my work or reach out through email or GitHub.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:mcutrackersupport@gmail.com">Send an Email ↗</a>
+          <a class="btn btn-secondary" href="https://github.com/Shashwat0213"
+             target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer><a class="brand" href="#home"><span>BUILD</span><b>BOX</b><i>.</i></a><span>© <span id="year"></span> BUILT BY SHASHWAT</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home">
+      <span class="brand-icon">B</span>
+      <span>BUILD<span class="accent">BOX</span></span>
+    </a>
+    <p>Everything I've Built. One Place.</p>
+    <span>© <span id="year"></span> SHASHWAT · BUILT WITH CURIOSITY</span>
+  </footer>
 
-  <dialog id="projectDialog" class="project-dialog">
-    <button class="dialog-close" id="dialogClose" aria-label="Close">×</button>
+  <dialog class="project-dialog" id="projectDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Close dialog">×</button>
     <div id="dialogContent"></div>
   </dialog>
 </body>
