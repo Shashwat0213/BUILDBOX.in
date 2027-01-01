@@ -1,0 +1,71 @@
+
+{
+  "projects": [
+    {
+      "name": "MARVEL MCU TRACKER",
+      "category": "website",
+      "categoryLabel": "WEBSITE + APP",
+      "icon": "✦",
+      "description": "Explore and track Marvel movies, series and specials in story order.",
+      "details": "A Marvel Cinematic Universe tracking project with a story-order catalogue, Firebase account features and progress tracking. The Android app download page is also available.",
+      "website": "https://shashwat0213.github.io/MARVEL-MCU-TRACKER/",
+      "download": "https://shashwat0213.github.io/MARVEL-MCU-TRACKER/download.html",
+      "github": "https://github.com/Shashwat0213/MARVEL-MCU-TRACKER",
+      "tags": ["Marvel", "MCU", "Tracker", "Firebase", "Android"]
+    },
+    {
+      "name": "CINEVAULT",
+      "category": "website",
+      "categoryLabel": "WEBSITE",
+      "icon": "▣",
+      "description": "A personal space to explore and track movies and web series.",
+      "details": "CINEVAULT is a movie and web-series tracking project designed to help users organise titles, mark favourites and keep track of their entertainment collection.",
+      "website": "https://shashwat0213.github.io/CINEVAULT/",
+      "tags": ["Movies", "Web Series", "Entertainment", "Tracker"]
+    },
+    {
+      "name": "NEXUS AI",
+      "category": "ai",
+      "categoryLabel": "AI WORKSPACE",
+      "icon": "◇",
+      "description": "A multi-model AI workspace bringing different AI providers together.",
+      "details": "NEXUS AI is a multi-model AI workspace project with a responsive interface, Firebase authentication and a backend gateway for supported AI providers.",
+      "website": "https://shashwat0213.github.io/NEXUS.ai/",
+      "github": "https://github.com/Shashwat0213/Ai2",
+      "tags": ["AI", "Multi Model", "Gemini", "Groq", "OpenRouter"]
+    },
+    {
+      "name": "J.A.R.V.I.S.",
+      "category": "ai",
+      "categoryLabel": "AI ASSISTANT",
+      "icon": "◎",
+      "description": "A personal AI assistant interface and automation experiment.",
+      "details": "An experimental personal assistant project exploring voice interaction, AI responses, Firebase authentication and an Android-focused assistant experience.",
+      "website": "https://shashwat0213.github.io/Jarvis-/",
+      "github": "https://github.com/Shashwat0213/Jarvis-",
+      "tags": ["AI", "Assistant", "Voice", "Firebase"]
+    }
+  ],
+  "milestones": [
+    {
+      "date": "PROJECT MILESTONE",
+      "title": "MARVEL MCU TRACKER",
+      "description": "Built a catalogue to explore Marvel content in story order, with tracking features."
+    },
+    {
+      "date": "PROJECT MILESTONE",
+      "title": "Firebase Integration",
+      "description": "Explored authentication and cloud-based project features using Firebase."
+    },
+    {
+      "date": "PROJECT MILESTONE",
+      "title": "NEXUS AI Workspace",
+      "description": "Started building a workspace that connects multiple AI model providers."
+    },
+    {
+      "date": "PROJECT MILESTONE",
+      "title": "J.A.R.V.I.S. Prototype",
+      "description": "Experimented with a personal assistant interface and voice interaction."
+    }
+  ]
+}
